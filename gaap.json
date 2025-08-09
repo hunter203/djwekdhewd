@@ -1,0 +1,64 @@
+[
+  {
+    "title": "ASC 606 \u2014 Revenue from Contracts with Customers",
+    "reference": "ASC 606-10",
+    "keywords": [
+      "revenue",
+      "performance obligation",
+      "contract",
+      "variable consideration",
+      "SaaS",
+      "standalone selling price"
+    ],
+    "summary": "Guidance for recognizing revenue based on transfer of control, five-step model, and disclosures."
+  },
+  {
+    "title": "ASC 842 \u2014 Leases",
+    "reference": "ASC 842-10",
+    "keywords": [
+      "leases",
+      "right-of-use",
+      "operating lease",
+      "finance lease",
+      "discount rate",
+      "lease term"
+    ],
+    "summary": "Recognition, measurement, presentation and disclosure of leases for lessees and lessors."
+  },
+  {
+    "title": "ASC 330 \u2014 Inventory",
+    "reference": "ASC 330-10",
+    "keywords": [
+      "inventory",
+      "lower of cost and net realizable value",
+      "LCNRV",
+      "FIFO",
+      "LIFO",
+      "standard cost"
+    ],
+    "summary": "Measurement and disclosure of inventory including cost flow assumptions and impairment."
+  },
+  {
+    "title": "ASC 805 \u2014 Business Combinations",
+    "reference": "ASC 805-10",
+    "keywords": [
+      "acquisition",
+      "goodwill",
+      "purchase price allocation",
+      "identifiable assets",
+      "contingent consideration"
+    ],
+    "summary": "Accounting for acquisitions using the acquisition method and related measurements."
+  },
+  {
+    "title": "ASC 740 \u2014 Income Taxes",
+    "reference": "ASC 740-10",
+    "keywords": [
+      "deferred tax",
+      "temporary differences",
+      "valuation allowance",
+      "uncertain tax positions"
+    ],
+    "summary": "Recognition and measurement of income tax expense, deferred taxes, and related disclosures."
+  }
+]
